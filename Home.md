@@ -1,1 +1,1 @@
-[UML VKR](https://github.com/baben0101/idb-19-06/wiki/UML)
+[UML вкр](https://github.com/baben0101/idb-19-06/wiki/UML-VKR)
