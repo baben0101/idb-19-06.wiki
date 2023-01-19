@@ -6,4 +6,4 @@
 ***
 Рассмотрим регистрацию на занятие.
 ## Use case
-![](https://ibb.co/KW3XLzy)
+![](http://www.plantuml.com/plantuml/png/XLBBRe905DtFLzomTu6wRlmLehGriPh0k0TDsuLDIBhfqdu2eAIa-FY5U_-ezsGI6cog2uOmvt7EN6OKso2oowUPcONtbko2ekd3ewN9D0h7ThgOcs1i5n5vlEKJD_B6N_ekEPSLL_ZsMiAxRXIIS2Mfh2MHr3Dc6OVZ80u9Yqz139fikE2J9AHMEHybKwjQCgz3xZloLXAbfdpGTGN9Dv9LrcYB7UTTqS29FXG_eoqVkTAdvefuZonDsyXpL-JxRPIozuX30fVSj6f97GY8IvWraf4aIYiOpJPAGRa6T4s1mO7hYoGSgftaMbvRVqm2HtF39LXstB3RzHewgq_5TroZ5zh82oPvKOJK4Q2aV0QLSwIYt7__b7gzEzUORdFwjoa3y_To_6RuLz7-DNHeHk5yehVt1m00)
